@@ -1,176 +1,165 @@
-<h1 align="center">Hi 👋, I'm HRUTHVIK SABHAPATHI</h1>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/sabhapathihruthvik/sabhapathihruthvik/main/github-header-image.png">
-</div>
+<h1 align="center">Hi, I'm Hruthvik 👋</h1>
+
+<p align="center">
+  <img src="./profile-banner.svg" alt="Hruthvik Sabhapathi — AI Engineer and Backend Systems Builder" width="100%" />
+</p>
 
 <h3 align="center">
-Python Full-Stack + AI Engineer | Building scalable systems, intelligent applications, and production-grade AI solutions.
-Currently working at <b>Trackmind</b> for client <b>S&P Global</b>.
+  AI Engineer · Backend Engineer · Systems Builder
 </h3>
 
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=sabhapathihruthvik&label=Profile%20views&color=0e75b6&style=flat" alt="sabhapathihruthvik" />
+<p align="center">
+  Building intelligent applications, scalable backend systems, and production-ready AI solutions.
 </p>
 
-- 🔭 Currently building scalable AI-driven backend systems  
-- 🚀 Recent work: **MCP Server** & large-scale **Django enterprise application**  
-- 🧠 Focused on AI systems, distributed architectures, and performance engineering  
-- 💬 Ask me about **Python, Django, FastAPI, AI Systems, Distributed Tech**  
-- 📫 How to reach me: **sabhapathihruthvik@gmail.com**
-
-<br><br><br>
-
-<h3 align="left">PROGRAMMING LANGUAGES</h3>
-<p align="left">
-
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40" /> — Low-level systems programming language focused on memory control and performance.
-</a><br>
-
-<a href="https://www.python.org" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" /> — High-level general-purpose language optimized for rapid development and AI systems.
-</a><br>
-
-<a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/rust-lang/rust-lang-icon.svg" alt="rust" width="40" height="40" /> — Memory-safe systems language with zero-cost abstractions and fearless concurrency.
-</a><br>
-
-<a href="https://go.dev/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/golang/golang-official.svg" alt="go" width="40" height="40" /> — Concurrent, compiled language designed for scalable distributed systems.
-</a><br>
-
-<a href="https://www.java.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/java/java-icon.svg" alt="java" width="40" height="40" /> — JVM-based enterprise language built for portability and large-scale backend systems.
-</a><br>
-
-<a href="https://dart.dev" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40" /> — Client-optimized language powering cross-platform applications via Flutter.
-</a><br>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/javascript/javascript-icon.svg" alt="JavaScript" width="40" height="40" /> — Event-driven scripting language for dynamic web and full-stack development.
-</a>
-
+<p align="center">
+  <a href="https://github.com/sabhapathihruthvik">
+    <img src="https://komarev.com/ghpvc/?username=sabhapathihruthvik&label=PROFILE%20VIEWS&color=6C63FF&style=for-the-badge" alt="Profile views" />
+  </a>
+  <a href="mailto:sabhapathihruthvik@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-0A0A0A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
 </p>
 
-
-<h3 align="left">FRAMEWORKS & LIBRARIES</h3>
-<p align="left">
-
-<a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer">
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40" /> — High-level Python framework following MVT architecture for rapid backend development.
-</a><br>
-
-<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40" /> — ASGI-based high-performance API framework with automatic OpenAPI generation.
-</a><br>
-
-<a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21~v2.svg" alt="flask" width="40" height="40" /> — Lightweight WSGI microframework for modular Python web services.
-</a><br>
-
-<a href="https://flutter.dev" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40" /> — UI toolkit for building natively compiled cross-platform applications.
-</a><br>
-
-<a href="https://react.dev" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/reactjs/reactjs-icon.svg" alt="React" width="40" height="40" /> — Component-based frontend library for building reactive user interfaces.
-</a><br>
-
-<a href="https://opencv.org/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40" /> — Computer vision library for real-time image and video processing.
-</a><br>
-
-<a href="https://pytorch.org/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40" /> — Dynamic deep learning framework optimized for research and GPU acceleration.
-</a><br>
-
-<a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40" /> — Scalable machine learning framework for production-grade AI deployment.
-</a><br>
-
-<a href="https://www.langchain.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/master/icons/langchain.svg" alt="langchain" width="40" height="40" /> — Framework for building LLM-powered applications with retrieval and tool integration.
-</a>
-
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=8B9DFF&center=true&vCenter=true&width=850&lines=Engineering+intelligent+systems.;Building+scalable+backend+architectures.;Exploring+LLMs%2C+Agents%2C+and+MCP.;Turning+complex+ideas+into+reliable+software." alt="Typing introduction" />
+  </a>
 </p>
 
+---
 
-<h3 align="left">DATABASES & DATA SYSTEMS</h3>
-<p align="left">
+## 👨‍💻 About Me
 
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg" alt="postgresql" width="40" height="40" /> — ACID-compliant relational database with advanced indexing and query planning.
-</a><br>
+I'm a software engineer focused on **AI engineering and backend development**. I enjoy designing systems that combine intelligent capabilities with reliable APIs, thoughtful architecture, and production-minded engineering.
 
-<a href="https://redis.io/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/redis/redis-icon.svg" alt="redis" width="40" height="40" /> — In-memory key-value store optimized for caching and pub/sub messaging.
-</a><br>
+- 🏢 Working at **Trackmind**, for client **S&P Global**
+- 🤖 Recent work includes an **MCP server** and a large-scale **Django enterprise application**
+- 🧠 Interested in LLM applications, agentic systems, retrieval, and AI infrastructure
+- ⚙️ Enjoy building APIs, data-intensive services, and distributed systems
+- 🔭 Currently exploring better ways to build reliable, scalable AI-powered applications
+- 📫 Reach me at **[sabhapathihruthvik@gmail.com](mailto:sabhapathihruthvik@gmail.com)**
 
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40" /> — Document-oriented NoSQL database built for horizontal scalability.
-</a><br>
+> My engineering philosophy: build software that is not only intelligent, but also reliable, maintainable, observable, and useful.
 
-<a href="https://cassandra.apache.org/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-icon.svg" alt="cassandra" width="40" height="40" /> — Distributed wide-column database designed for high availability at scale.
-</a><br>
+## 🚀 Featured Work
 
-<a href="https://supabase.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/supabase/supabase-icon.svg" alt="supabase" width="40" height="40" /> — Open-source backend platform built on PostgreSQL with real-time APIs.
-</a><br>
+A few areas of work I enjoy building. Add links to public repositories or demos when they are available.
 
-<a href="https://www.pinecone.io/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/pinecone-icon.svg" alt="pinecone" width="40" height="40" /> — Managed vector database optimized for similarity search in AI workloads.
-</a>
+| Project / Area | What it focuses on |
+|---|---|
+| **MCP Server** | Connecting AI applications with tools and external capabilities through the Model Context Protocol |
+| **Enterprise Django Application** | Backend development for a large-scale enterprise application |
+| **AI Engineering Experiments** | Exploring LLM workflows, agentic patterns, retrieval, and practical AI integrations |
 
+## 🧰 Technology Stack
+
+### Languages
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" title="Python" alt="Python" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" title="C" alt="C" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/golang/golang-icon.svg" title="Golang" alt="Golang" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" title="Rust" alt="Rust" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/java/java-icon.svg" title="Java" alt="Java" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/javascript/javascript-icon.svg" title="JavaScript" alt="JavaScript" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" title="Bash" alt="Bash" width="42" height="42" />
 </p>
 
-
-<h3 align="left">DEVOPS & DISTRIBUTED SYSTEMS</h3>
-<p align="left">
-
-<a href="https://aws.amazon.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="aws" width="40" height="40" /> — Cloud platform offering scalable compute, storage, and distributed infrastructure services.
-</a><br>
-
-<a href="https://kubernetes.io/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40" /> — Container orchestration system for automated deployment and scaling.
-</a><br>
-
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40" /> — Containerization platform for packaging applications with dependencies.
-</a><br>
-
-<a href="https://www.jenkins.io/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40" /> — Automation server for CI/CD pipeline orchestration.
-</a><br>
-
-<a href="https://kafka.apache.org/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40" /> — Distributed event streaming platform for real-time data pipelines.
-</a><br>
-
-<a href="https://www.jaegertracing.io/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/jaegertracingio/jaegertracingio-icon.svg" alt="jaeger" width="40" height="40" /> — Distributed tracing system for observability in microservices.
-</a><br>
-
-<a href="https://ollama.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/master/icons/ollama.svg" alt="ollama" width="40" height="40" /> — Local LLM runtime for deploying and managing open-source large language models.
-</a><br>
-
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40" /> — Distributed version control system for source code management.
-</a>
-
+### Backend, APIs & Runtime
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/fastapi/default.svg" title="FastAPI" alt="FastAPI" width="42" height="42" />
+  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" title="Django" alt="Django" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21~v2.svg" title="Flask" alt="Flask" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg" title="Node.js" alt="Node.js" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/nginx/nginx-icon.svg" title="Nginx" alt="Nginx" width="42" height="42" />
 </p>
 
+### AI, LLMs & Machine Learning
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/langchain/default.svg" title="LangChain" alt="LangChain" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/langgraph/default.svg" title="LangGraph" alt="LangGraph" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/model-context-protocol/light.svg" title="Model Context Protocol" alt="Model Context Protocol" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/hugging-face/default.svg" title="Hugging Face" alt="Hugging Face" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" title="PyTorch" alt="PyTorch" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" title="TensorFlow" alt="TensorFlow" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" title="OpenCV" alt="OpenCV" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/master/icons/ollama.svg" title="Ollama" alt="Ollama" width="42" height="42" />
+</p>
 
-<h3 align="left">OPERATING SYSTEMS</h3>
-<p align="left">
+### Databases, Search & Data Systems
+<p>
+  <img src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg" title="PostgreSQL" alt="PostgreSQL" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/redis/redis-icon.svg" title="Redis" alt="Redis" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDB" alt="MongoDB" width="48" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-icon.svg" title="Cassandra" alt="Cassandra" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/supabase/supabase-icon.svg" title="Supabase" alt="Supabase" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/pinecone-icon.svg" title="Pinecone" alt="Pinecone" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/sqlite/default.svg" title="SQLite" alt="SQLite" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/opensearch/default.svg" title="OpenSearch" alt="OpenSearch" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/neo4j/default.svg" title="Neo4j" alt="Neo4j" width="42" height="42" />
+</p>
 
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40" /> — Unix-based open-source operating system powering servers and cloud infrastructure.
-</a>
+### Cloud, DevOps & Infrastructure
+<p>
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" title="AWS" alt="AWS" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" title="Docker" alt="Docker" width="48" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" title="Kubernetes" alt="Kubernetes" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" title="Terraform" alt="Terraform" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" title="Jenkins" alt="Jenkins" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/github-actions/default.svg" title="GitHub Actions" alt="GitHub Actions" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" title="Apache Kafka" alt="Apache Kafka" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/prometheusio/prometheusio-icon.svg" title="Prometheus" alt="Prometheus" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" title="Grafana" alt="Grafana" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/jaegertracingio/jaegertracingio-icon.svg" title="Jaeger" alt="Jaeger" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" title="Git" alt="Git" width="42" height="42" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="42" height="42" />
+</p>
 
-</p></p>
+## 🧭 Engineering Interests
+
+- **AI Engineering:** LLM applications, agentic workflows, tool calling, RAG, evaluation
+- **Backend Engineering:** API design, async processing, performance, service architecture
+- **Distributed Systems:** messaging, event-driven architecture, caching, reliability
+- **Data & Search:** relational databases, vector search, graph databases, indexing
+- **Infrastructure:** containers, orchestration, infrastructure as code, CI/CD
+- **Observability:** metrics, logs, tracing, monitoring
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sabhapathihruthvik&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabhapathihruthvik&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sabhapathihruthvik&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sabhapathihruthvik&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
+</p>
+
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sabhapathihruthvik/sabhapathihruthvik/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
+</p>
+
+---
+
+## 🤝 Connect
+
+<p align="center">
+  <a href="mailto:sabhapathihruthvik@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <!-- Add your LinkedIn and portfolio URLs when ready. -->
+</p>
+
+<p align="center">
+  <i>Always learning. Always building. Always improving.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:151B3B,50:3949AB,100:7C4DFF&height=120&section=footer" width="100%" alt="Decorative gradient footer" />
+</p>
