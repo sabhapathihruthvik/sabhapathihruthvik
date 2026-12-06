@@ -44,8 +44,7 @@ I'm a software engineer focused on **AI engineering and backend development**. I
 
 ## 🚀 Featured Work
 
-A few areas of work I enjoy building. Add links to public repositories or demos when they are available.
-
+A few areas of work I enjoy building.
 | Project / Area | What it focuses on |
 |---|---|
 | **MCP Server** | Connecting AI applications with tools and external capabilities through the Model Context Protocol |
