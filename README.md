@@ -70,6 +70,7 @@ A few areas of work I enjoy building. Add links to public repositories or demos 
   <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/fastapi/default.svg" title="FastAPI" alt="FastAPI" width="42" height="42" />
   <img src="https://cdn.worldvectorlogo.com/logos/django.svg" title="Django" alt="Django" width="42" height="42" />
   <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21~v2.svg" title="Flask" alt="Flask" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/sqlalchemy/default.svg" title="SQLAlchemy" alt="SQLAlchemy" width="42" height="42" />
   <img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg" title="Node.js" alt="Node.js" width="42" height="42" />
   <img src="https://www.vectorlogo.zone/logos/nginx/nginx-icon.svg" title="Nginx" alt="Nginx" width="42" height="42" />
 </p>
@@ -78,7 +79,8 @@ A few areas of work I enjoy building. Add links to public repositories or demos 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/langchain/default.svg" title="LangChain" alt="LangChain" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/langgraph/default.svg" title="LangGraph" alt="LangGraph" width="42" height="42" />
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/model-context-protocol/light.svg" title="Model Context Protocol" alt="Model Context Protocol" width="42" height="42" />
+  <img src="./mcp.svg" title="Model Context Protocol (MCP)" alt="Model Context Protocol" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/litellm-proxy/default.svg" title="LiteLLM" alt="LiteLLM" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/hugging-face/default.svg" title="Hugging Face" alt="Hugging Face" width="42" height="42" />
   <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" title="PyTorch" alt="PyTorch" width="42" height="42" />
   <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" title="TensorFlow" alt="TensorFlow" width="42" height="42" />
@@ -94,7 +96,7 @@ A few areas of work I enjoy building. Add links to public repositories or demos 
   <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-icon.svg" title="Cassandra" alt="Cassandra" width="42" height="42" />
   <img src="https://www.vectorlogo.zone/logos/supabase/supabase-icon.svg" title="Supabase" alt="Supabase" width="42" height="42" />
   <img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/pinecone-icon.svg" title="Pinecone" alt="Pinecone" width="42" height="42" />
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/sqlite/default.svg" title="SQLite" alt="SQLite" width="42" height="42" />
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" title="SQLite" alt="SQLite" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/opensearch/default.svg" title="OpenSearch" alt="OpenSearch" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/neo4j/default.svg" title="Neo4j" alt="Neo4j" width="42" height="42" />
 </p>
@@ -107,10 +109,14 @@ A few areas of work I enjoy building. Add links to public repositories or demos 
   <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" title="Terraform" alt="Terraform" width="42" height="42" />
   <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" title="Jenkins" alt="Jenkins" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/github-actions/default.svg" title="GitHub Actions" alt="GitHub Actions" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/temporal/default.svg" title="Temporal" alt="Temporal" width="42" height="42" />
+<img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" title="RabbitMQ" alt="RabbitMQ" width="42" height="42" />
+<img src="https://www.vectorlogo.zone/logos/helmsh/helmsh-icon.svg" title="Helm" alt="Helm" width="42" height="42" />
   <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" title="Apache Kafka" alt="Apache Kafka" width="42" height="42" />
   <img src="https://www.vectorlogo.zone/logos/prometheusio/prometheusio-icon.svg" title="Prometheus" alt="Prometheus" width="42" height="42" />
   <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" title="Grafana" alt="Grafana" width="42" height="42" />
   <img src="https://www.vectorlogo.zone/logos/jaegertracingio/jaegertracingio-icon.svg" title="Jaeger" alt="Jaeger" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/opentelemetry/default.svg" title="OpenTelemetry" alt="OpenTelemetry" width="42" height="42" />
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" title="Git" alt="Git" width="42" height="42" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="42" height="42" />
 </p>
@@ -139,12 +145,6 @@ A few areas of work I enjoy building. Add links to public repositories or demos 
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sabhapathihruthvik&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
 </p>
 
-## 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sabhapathihruthvik/sabhapathihruthvik/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
-</p>
-
 ---
 
 ## 🤝 Connect
@@ -153,7 +153,9 @@ A few areas of work I enjoy building. Add links to public repositories or demos 
   <a href="mailto:sabhapathihruthvik@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <!-- Add your LinkedIn and portfolio URLs when ready. -->
+  <a href="https://www.linkedin.com/in/sabhapathihruthvik/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 <p align="center">
